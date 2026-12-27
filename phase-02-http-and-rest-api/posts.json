@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction to Node.js",
+    "content": "Node.js allows developers to run JavaScript outside the browser.",
+    "author": "Yasmin",
+    "category": "Programming"
+  },
+  {
+    "id": 2,
+    "title": "Getting Started with Express.js",
+    "content": "Express.js is a Node.js framework used to build web applications and REST APIs.",
+    "author": "Abebe",
+    "category": "Backend Development"
+  },
+  {
+    "id": 3,
+    "title": "Understanding REST APIs",
+    "content": "REST APIs allow clients and servers to communicate using HTTP methods.",
+    "author": "Sara",
+    "category": "Web Development"
+  },
+  {
+    "id": 4,
+    "title": "Introduction to MongoDB",
+    "content": "MongoDB is a NoSQL database that stores data in flexible document structures.",
+    "author": "Yasmin",
+    "category": "Database"
+  },
+  {
+    "id": 5,
+    "title": "Understanding HTTP Status Codes",
+    "content": "HTTP status codes indicate whether a request was successful or encountered an error.",
+    "author": "Abebe",
+    "category": "Web Development"
+  },
+  {
+    "id": 6,
+    "title": "Understanding Express Middleware",
+    "content": "Express middleware functions have access to the request, response, and next function. They are used for logging, authentication, validation, and other operations.",
+    "author": "Yasmin",
+    "category": "Backend Development"
+  }
+]
